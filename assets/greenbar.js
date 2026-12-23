@@ -54,7 +54,7 @@
       let d = "", pen = false;
       vals.forEach((v, i) => {
         if (v === null || v === undefined || Number.isNaN(v)) { pen = false; return; }
-        d += (pen ? "L" : "M") + X(i).toFixed(2) + " " + Y(v).toFixed(2);
+        d += (pen ? "L" : "M") + X(i).toFixed(2) + " " + Y(v).toFixed(2) + (pen ? "" : "l0 0"); // the empty step makes a single point show as a dot
         pen = true;
       });
       return d;
