@@ -1,0 +1,193 @@
+{
+ "first": "1954-07",
+ "last": "2026-11",
+ "months": 869,
+ "recessions": [
+  "Sep 1957",
+  "May 1960",
+  "Jan 1970",
+  "Dec 1973",
+  "Feb 1980",
+  "Aug 1981",
+  "Aug 1990",
+  "Apr 2001",
+  "Jan 2008",
+  "Mar 2020"
+ ],
+ "alarms": {
+  "first": {
+   "name": "My first formula",
+   "level": 50,
+   "caught": 4,
+   "share": 0.703,
+   "best": {
+    "level": 0,
+    "caught": 10,
+    "share": 1
+   },
+   "monthBefore": [
+    74.88,
+    73.68,
+    3.27,
+    2.53,
+    0.29,
+    0.01,
+    12.12,
+    41.11,
+    67.09,
+    88.9
+   ],
+   "low": 0.01,
+   "high": 99.88
+  },
+  "turned": {
+   "name": "The same formula, rate turned round",
+   "level": 50,
+   "caught": 7,
+   "share": 0.368,
+   "best": {
+    "level": 95,
+    "caught": 5,
+    "share": 0.093
+   },
+   "monthBefore": [
+    15.14,
+    33.21,
+    95.09,
+    98.78,
+    99.97,
+    100,
+    95.52,
+    53.41,
+    37.67,
+    3.26
+   ],
+   "low": 1.08,
+   "high": 100
+  },
+  "gap": {
+   "name": "10-year rate minus 3-month rate",
+   "level": 0,
+   "caught": 7,
+   "share": 0.058,
+   "best": {
+    "level": 0.25,
+    "caught": 10,
+    "share": 0.106
+   },
+   "monthBefore": [
+    0.56,
+    1.05,
+    -0.17,
+    -1.1,
+    -1.2,
+    -0.67,
+    0.85,
+    0.47,
+    1.1,
+    -0.02
+   ],
+   "low": -2.65,
+   "high": 4.42
+  },
+  "fed": {
+   "name": "The Fed's rate",
+   "level": 5,
+   "caught": 7,
+   "share": 0.355,
+   "best": {
+    "level": 6.5,
+    "caught": 6,
+    "share": 0.137
+   },
+   "monthBefore": [
+    3.24,
+    3.92,
+    8.97,
+    10.03,
+    13.82,
+    19.04,
+    8.15,
+    5.31,
+    4.24,
+    1.58
+   ],
+   "low": 0.05,
+   "high": 19.1
+  },
+  "rise": {
+   "name": "How much the Fed's rate rose in a year",
+   "level": 1,
+   "caught": 6,
+   "share": 0.211,
+   "best": {
+    "level": 0.75,
+    "caught": 10,
+    "share": 0.26
+   },
+   "monthBefore": [
+    0.51,
+    0.96,
+    2.95,
+    4.97,
+    3.75,
+    10.01,
+    -1.09,
+    -0.54,
+    -1,
+    -0.82
+   ],
+   "low": -7.7,
+   "high": 10.01
+  },
+  "jobless": {
+   "name": "Unemployment",
+   "level": 4.5,
+   "caught": 5,
+   "share": 0.238,
+   "best": {
+    "level": 5.25,
+    "caught": 8,
+    "share": 0.382
+   },
+   "monthBefore": [
+    4.1,
+    5.2,
+    3.5,
+    4.8,
+    6.3,
+    7.2,
+    5.5,
+    4.3,
+    5,
+    3.5
+   ],
+   "low": 3.4,
+   "high": 14.8
+  }
+ },
+ "misses": {
+  "since1955": {
+   "jobs": {
+    "rule": 0.887,
+    "same": 0.868
+   },
+   "prices": {
+    "rule": 1.807,
+    "same": 1.474,
+    "two": 2.086
+   }
+  },
+  "since2000": {
+   "jobs": {
+    "rule": 0.838,
+    "same": 1.009
+   },
+   "prices": {
+    "rule": 1.537,
+    "same": 1.549,
+    "two": 1.251
+   }
+  }
+ }
+}

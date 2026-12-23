@@ -1,19 +1,14 @@
 {
   "name": "economic-scenario-analysis",
-  "version": "1.0.0",
-  "description": "Interactive Macroeconomic Scenario Simulator with Empirical OLS Estimation and Uncertainty Bounds",
-  "main": "src/js/model.js",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Set your own recession alarm on 72 years of real monthly data",
   "scripts": {
-    "test": "node tests/test_model_parity.cjs && py -3.14 tests/test_econometric_estimation.py",
-    "test:browser": "node tests/test_browser_smoke.cjs"
+    "test": "node --test",
+    "compare": "node scripts/compare.js",
+    "start": "npx --yes serve ."
   },
-  "keywords": [
-    "econometrics",
-    "macroeconomics",
-    "ols",
-    "scenario-analysis",
-    "fred-data"
-  ],
   "author": "Akshay Kumar",
-  "license": "MIT"
+  "license": "MIT",
+  "engines": { "node": ">=20" }
 }
